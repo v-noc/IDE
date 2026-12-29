@@ -4,5 +4,13 @@
   "installCommand": "cd src/frontend && corepack enable && yarn install",
   "buildCommand": "cd src/frontend && yarn build",
   "outputDirectory": "src/frontend/dist",
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "vnoc.vercel.app" }],
+      "destination": "https://www.vnoc.dev/",
+      "statusCode": 301
+    }
+  ],
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }

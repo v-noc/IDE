@@ -18,6 +18,13 @@
 
 ---
 
+> [!IMPORTANT]
+> **V-NOC has moved and been rewritten in Rust.** This Python/TypeScript repository is no longer maintained.
+> Development continues at **[github.com/yaredtsy/vnoc](https://github.com/yaredtsy/vnoc)**, and the website is now **[www.vnoc.dev](https://www.vnoc.dev)**.
+> The old hosted app at `vnoc.vercel.app` redirects there.
+
+---
+
 V-NOC replaces the archaic file-and-folder system with a **logic graph**, moving the burden of *connecting the dots* from the human brain to the computer. Code, calls, dependencies, logs, tests, documentation, and version history all live as **nodes and edges in a single, queryable graph** — backed by [TerminusDB](https://terminusdb.com/), a graph database with built-in Git-style version control.
 
 ![V-NOC Main View](/assets/v-noc.gif)
